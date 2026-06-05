@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="30" stroke="#00d4ff" stroke-width="1" stroke-opacity="0.4"/>
+  <circle cx="32" cy="32" r="20" stroke="#00d4ff" stroke-width="0.5" stroke-dasharray="4 6" stroke-opacity="0.3"/>
+  <!-- Star symbol -->
+  <path d="M32 8 L35 28 L52 24 L38 36 L44 54 L32 42 L20 54 L26 36 L12 24 L29 28 Z"
+        stroke="#00d4ff" stroke-width="1.5" fill="rgba(0,212,255,0.15)" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="3" fill="#00d4ff"/>
+</svg>
